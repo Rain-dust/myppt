@@ -834,7 +834,7 @@ header .row{gap:18px}header button{font-size:20px}
 .share5,.station5{padding:22px;background:#111227}.share5 button{padding:14px 19px;background:#383453;color:var(--milk)}.share5 button:last-child{color:#16172a;background:var(--mint)}.station5 strong{color:var(--sun)}
 #form5 label{display:grid;align-items:center;grid-template-columns:140px 1fr;gap:15px}#form5 select{appearance:auto;min-width:0;border:2px solid #655f8c;background:#101028;color:var(--milk);font:24px/1.5 Consolas,"Microsoft YaHei";padding:12px}
 #report5{min-height:74px}.refs5{display:grid;grid-template-columns:repeat(3,1fr);gap:11px 27px;font-size:21px}#progress5{width:100%;accent-color:#65f4cb}
-#dots{gap:3px}#dots button,#dots button:after{width:9px}#dots button.newUnit{margin-left:5px}#dialog[data-type=o] #overlay{width:1350px;padding:22px 32px}#dialog[data-type=o] .menu{grid-template-columns:repeat(4,1fr);gap:0 18px;margin-top:14px}#dialog[data-type=o] .menu button{min-height:46px;padding:7px 0;font-size:21px}#dialog[data-type=o] .menu button:hover{background:#312f56}
+#stage[data-safe] footer{right:var(--safe)}#stage[data-safe] #dots{position:static;transform:none;gap:1px}#stage[data-safe] footer .row{gap:17px;white-space:nowrap}#dots{gap:3px}#dots button,#dots button:after{width:9px}#dots button.newUnit{margin-left:5px}#dialog[data-type=o] #overlay{width:1350px;padding:22px 32px}#dialog[data-type=o] .menu{grid-template-columns:repeat(4,1fr);gap:0 18px;margin-top:14px}#dialog[data-type=o] .menu button{min-height:46px;padding:7px 0;font-size:21px}#dialog[data-type=o] .menu button:hover{background:#312f56}
 header .row{gap:14px}header .row button{font-size:19px}
 #stage #lab5.tight5{gap:10px;padding:20px 25px;font-size:23px}#stage #lab5.tight5 pre{font-size:20px}#stage #lab5.tight5 h3{font-size:31px}
 #stage .fresh5 .stack h2{text-wrap:balance}.fresh5 .box{overflow:hidden}
@@ -899,7 +899,14 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],pad=n=>String(n).padStart(2,'0'),clamp=(n,a,b)=>Math.max(a,Math.min(b,n)),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const page=$('#page'),stage=$('#stage'),overlay=$('#overlay'),dialog=$('#dialog'),intro=$('#intro'),movie=$('#movie'),view=$('#view'),caption=$('#caption');
 let lite=matchMedia('(prefers-reduced-motion:reduce)').matches||navigator.hardwareConcurrency<=2,lab=true,film=null,idx=0,atPage=0,doIt=null,timer,opening,notice,speaker,sceneNo=0,openTime=0,pointer=[0,0],busy=false;
-function resize(){stage.style.setProperty('--s',Math.min(innerWidth/1440,innerHeight/810))}
+function resize(){
+ const hosted=location.hostname.endsWith('.netlify.app'),s=Math.min(innerWidth/1440,innerHeight/810);
+ let bottom=hosted&&s<.65?56:0;
+ stage.style.top=bottom?'calc(50% - 28px)':'50%';
+ stage.style.setProperty('--s',Math.min(innerWidth/1440,(innerHeight-bottom)/810));
+ const safe=hosted&&!bottom&&(innerHeight-810*s)<118?Math.ceil((195-(innerWidth-1440*s)/2)/s):55;
+ stage.toggleAttribute('data-safe',safe>55);stage.style.setProperty('--safe',Math.max(55,safe)+'px')
+}
 resize();window.addEventListener('resize',resize);
 function toast(t){$('#msg').textContent=t;$('#msg').hidden=false;clearTimeout(notice);notice=setTimeout(()=>$('#msg').hidden=true,2400)}
 const sky=$('#sky'),art=sky.getContext('2d'),anim=$('#fire').getContext('2d');
