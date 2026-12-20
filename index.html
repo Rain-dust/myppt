@@ -1280,7 +1280,7 @@ function tour(){
  if(n===reel.length){stopTour();return}
  let [a,ms]=reel[n++];
  if(a==='d')film.change();else if(a==='s'){
- let start=performance.now();function sweep(now){if(!tourRun||idx!==18)return;let f=(now-start)/3300;film.setSplit(.67+.23*cos(f*PI*2));if(f<1)requestAnimationFrame(sweep)}requestAnimationFrame(sweep)
+ let start=performance.now();function sweep(now){if(!tourRun||idx!==18)return;let f=(now-start)/3300;film.setSplit(.67+.23*Math.cos(f*Math.PI*2));if(f<1)requestAnimationFrame(sweep)}requestAnimationFrame(sweep)
  }else go(a);
  tourId=setTimeout(next,ms)
  }next()
