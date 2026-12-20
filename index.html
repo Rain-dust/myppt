@@ -750,7 +750,74 @@ code{color:var(--mint)}.full{display:flex;flex-direction:column;justify-content:
  .links3{display:flex;align-items:center;gap:20px}.links3 button{font:23px var(--pixel);color:var(--milk)}
  .links3 button:hover{color:var(--mint)}.matrix .row>span{font-size:23px}
  .compact .art{object-fit:cover}
- </style><script>/*The MIT License
+ 
+#stage{--glow:#70f5de;--hue:0deg}
+#stage:not(.land):before{background:linear-gradient(90deg,#0d1126eb,#11122ac2 44%,#1715359c),linear-gradient(#11112999,#11112923 53%,#15112bba)}
+#stage:not(.land) #sky{filter:hue-rotate(var(--hue))}.stack h2,.lead,.blurb{text-shadow:2px 3px #100f27}
+#page .stack>h2{font-size:56px}.brand:before{color:var(--glow);animation:rotateMark 5s steps(4) infinite}.brand span{color:var(--glow)}
+#dots{gap:4px;position:absolute;left:50%;transform:translateX(-50%)}#dots button,#dots button:after{width:12px}#dots .now:after{background:var(--sun);animation:blink .9s steps(2) infinite}
+#dots button.newUnit{margin-left:7px}#dots .now{position:relative}
+#dots .now:before{content:"";position:absolute;top:-6px;background:#ffcf75;width:16px;height:10px;box-shadow:-3px -4px 0 -2px #ffcf75,3px -4px 0 -2px #ffcf75;clip-path:polygon(0 0,22% 0,22% 30%,78% 30%,78% 0,100% 0,100% 100%,0 100%);animation:bob .9s steps(3) infinite}
+#dialog[data-type=o] .menu{grid-template-columns:repeat(4,1fr);gap:0 17px}#dialog[data-type=o] .menu button{font-size:20px;padding:14px 0;gap:7px;min-height:60px}
+#dialog[data-type=o] #overlay{width:1300px}#dialog[data-type=n] #overlay{width:1210px}#dialog[data-type=n] #overlay p{font-size:21px;margin:10px 0;line-height:1.55}
+#dialog[data-type=n] .bar .alt{font-size:19px;padding:10px 14px}#dialog[data-type=c] #overlay{width:1200px}#dialog:not([hidden])~#msg{bottom:16px;font-size:19px;pointer-events:none}
+header .row{gap:18px}header button{font-size:20px}
+.inside{padding:32px;display:grid;gap:21px;font-size:26px;line-height:1.56}.inside p{margin:0}.inside h3{font-size:37px}.inside .quote{background:#11132a;color:#fff2cd;padding:18px 24px;border-left:5px solid var(--glow)}
+.jump{color:var(--mint);font-family:var(--pixel);border-bottom:2px dashed #83c6bd}.jump:hover{color:var(--sun)}
+#shelf,#which{min-height:456px;align-content:center}#which .row{font-size:22px;gap:22px}#which .alt{font-size:22px}
+#pathway{display:flex;justify-content:space-between;gap:24px;padding:18px 0 25px;border-bottom:2px dashed #626085}#pathway div{flex:1;position:relative;color:#a9a6c2;display:grid;justify-items:center;font:24px var(--pixel);gap:16px}
+#pathway div:not(:last-child):after{content:"";width:50%;height:5px;position:absolute;top:28px;left:88%;background:repeating-linear-gradient(90deg,currentColor 0 6px,transparent 6px 12px);animation:pipe .7s linear infinite}
+#pathway div.lit{color:var(--mint)}#pathway div.lit .nodeIcon{animation:bob 1.7s steps(5) infinite;color:var(--sun)}
+.nodeIcon{display:block;width:78px;height:56px;border:5px solid currentColor;background:linear-gradient(currentColor,currentColor) left 0 top 7px /100% 4px no-repeat;box-shadow:6px 6px #101129}
+.nodeIcon.n1{background:linear-gradient(currentColor,currentColor) 8px 7px/21px 31px no-repeat,linear-gradient(currentColor,currentColor) 36px 9px/24px 7px no-repeat,linear-gradient(currentColor,currentColor) 36px 25px/18px 5px no-repeat}
+.nodeIcon.n2{background:repeating-linear-gradient(currentColor 0 5px,transparent 5px 14px);width:62px}.nodeIcon.n3{width:59px;border-radius:50% / 20%;background:repeating-linear-gradient(transparent 0 12px,currentColor 12px 17px)}
+#flowText{display:grid;gap:20px;min-height:239px;align-content:center}
+.poster,.stub,.chute{min-height:438px;display:grid;place-items:center;position:relative;overflow:hidden}.poster{background:#ff664c;color:#1b172a;display:flex;padding:46px}
+.poster h2{font-size:94px;line-height:1.02;margin:26px 0}.poster b{font:38px var(--pixel)}.poster small{font-weight:bold;letter-spacing:3px}
+.vinyl{background:radial-gradient(circle,#181627 0 2%,#ffce72 2% 16%,#f46363 16% 18%,#16142a 18% 22%,transparent 22%),repeating-radial-gradient(circle,#19172b 0px 4px,#353050 4px 6px);position:absolute;right:-115px;width:520px;height:520px;border-radius:50%;overflow:hidden;animation:spinDisc 11s linear infinite}
+.vinyl:after{content:"";position:absolute;inset:0;background:conic-gradient(transparent 10%,#d0ccea50 20%,transparent 26% 62%,#d0ccea33 69%,transparent 73%);mask:radial-gradient(circle,transparent 23%,#000 24%)}
+.stub,.chute{background:repeating-linear-gradient(-45deg,#403569 0 14px,#453765 14px 28px)}
+.ticket,#slip{position:relative;background:#fff1cf;color:#191731;padding:28px 36px;box-shadow:12px 12px #11102988;transform:rotate(-4deg);width:71%;display:grid;gap:15px}
+.ticket{animation:ticketIn .48s steps(12) both}.ticket h3{font-size:48px}#slip{transform:none}.bars{height:46px;background:repeating-linear-gradient(90deg,#191731 0 3px,transparent 3px 8px,#191731 8px 16px,transparent 16px 20px,#191731 20px 21px,transparent 21px 24px)}
+.recipe b{font-size:23px;align-self:center;font-weight:400;margin-right:8px}.recipe button{min-width:159px}
+.sketch{display:grid;align-content:center;justify-items:start;gap:20px;padding:38px 30px;min-height:449px;background:#fff0cc;color:#171931;isolation:isolate;position:relative;overflow:hidden}.sketch:not(.paper):after{content:"";position:absolute;right:0;top:0;width:39%;height:100%;background:var(--vista) 81% center/cover;image-rendering:pixelated;z-index:-1}.sketch button{color:#fff1cf;background:#161831;padding:12px 24px;font-family:var(--pixel);box-shadow:5px 5px #ff7a5c}.sketch.paper{border:14px solid #675283;justify-items:center;text-align:center}.sketch.paper:after{content:"";height:100%;width:6px;position:absolute;top:0;right:12%;border-left:4px dashed #ad7e68}.sketch #response{font-size:21px;min-height:31px;font-weight:bold}
+.badlog{margin:22px 0;background:#100d23;color:#ffa381;padding:20px;white-space:pre-wrap;font-size:23px}
+#page .box{border-color:#8580ab}#page .box>.bar{background:linear-gradient(100deg,#393858,#302e4f)}
+#page .lamps i{animation:lamp 1.6s steps(2) infinite}#page .lamps i:nth-child(2){animation-delay:-.5s}#page .lamps i:nth-child(3){animation-delay:-1s}
+#page.in .stack>*{animation:rise .32s steps(8) both}#page.in .stack>*:nth-child(n+2){animation-delay:.06s}#page.in .stack>*:nth-child(n+3){animation-delay:.12s}
+#page.in .center{animation:popIn .4s steps(12) both}#page.in .mock .art{animation:artArrive .42s steps(12) both}
+#page .file button.on{border-left:5px solid var(--glow);color:var(--glow)}#page .file button.on span{animation:bob 1.2s steps(3) infinite}
+#page .action:hover,#page .alt:hover{transform:translate(-2px,-3px)}#page button:active{transform:translateY(4px)}
+#page.in .mock:not(.compact) .act{transition:background .16s,transform .16s}.flipText{animation:flipText .27s steps(9) both}
+#screen{transition:width .34s cubic-bezier(.22,1,.36,1)}
+#log,.inside,#flowText{overflow-wrap:anywhere}.menu span{min-width:23px}
+#stage:not(.lite) #page .mock .act:disabled{background:repeating-linear-gradient(-45deg,#202038 0 8px,#3e3558 8px 16px);background-size:45px 45px;animation:pipe 1s linear infinite;opacity:1}
+.pixbit{position:absolute;pointer-events:none;z-index:8;width:9px;height:9px}
+.lex{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 30px;margin-top:15px}.lex div{font-size:20px;line-height:1.45;border-top:1px solid #575172;padding-top:10px}.lex b{color:var(--mint);display:block}
+@keyframes bob{50%{transform:translateY(-5px)}}@keyframes rotateMark{to{transform:rotate(90deg)}}@keyframes blink{50%{opacity:.67}}
+@keyframes lamp{30%{opacity:.5}}@keyframes pipe{to{background-position:24px 0}}
+@keyframes ticketIn{from{transform:rotate(-10deg) translateY(190px)}}@keyframes spinDisc{to{transform:rotate(360deg)}}
+@keyframes rise{from{opacity:.3;transform:translateX(-18px)}}@keyframes popIn{from{opacity:.3;transform:translate(18px,13px) scale(.97)}}@keyframes flipText{from{opacity:.25;transform:translateY(8px)}}@keyframes artArrive{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+
+#dialog[data-type=g] #overlay{width:1300px;padding:25px 32px}#dialog .lex{grid-template-columns:repeat(3,1fr);gap:10px 26px}#dialog .lex div{font-size:19px;line-height:1.38;padding-top:8px}
+#page .narrow .stack h2{font-size:51px}.vinyl{right:-144px}.poster h2{font-size:86px}
+#shelf{padding:25px 30px;gap:14px}#shelf .quote{padding:13px 20px}#shelf p:not(.px){font-size:24px}
+.demos{height:95px;display:flex;overflow:hidden;align-items:center;justify-content:center;gap:22px;background:#12132c;position:relative;isolation:isolate}
+.demos small{position:absolute;left:12px;bottom:9px;font:16px var(--pixel);color:#fff3d4}.demo0{background:#fe9c71;color:#231b38}.demo0 small{color:#231b38}.demo0 .vinyl{width:185px;height:185px;right:10%}
+.demo0 strong{margin-right:16%;font:52px var(--pixel)}.demo1{padding:13px 110px;gap:7px}.demo1 i{flex:1;background:#70dac4;height:100%;animation:shuff 3.5s steps(12) infinite alternate}.demo1 i:nth-child(2n){background:#635e97;animation-delay:-2s}.demo1 i:nth-child(3){background:#ffd875;animation-delay:-1s}
+.demo2 i{width:17px;height:24px;background:#ff8573;animation:meter 1.2s steps(7) infinite alternate}.demo2 i:nth-child(2n){background:#ffce76;animation-delay:-.7s}.demo2 i:nth-child(3n){animation-delay:-.4s;background:var(--mint)}.demo2 i:nth-child(5n){animation-delay:-1s}
+.demo3{background:#94d7c5;color:#19162a;flex-direction:column;gap:0}.demo3 small{color:#16182b}.demo3 b,.demo3 p{width:68%;font-size:21px!important}.demo3 p{animation:unfold 4s steps(6) infinite;overflow:hidden}
+.demo4 span,.demo5 span{font:24px var(--pixel);color:var(--mint);border:2px solid #787995;padding:9px 13px}.demo4 span{animation:routeIt 3s steps(1) infinite}.demo4 span:nth-child(2){animation-delay:1s}.demo4 span:nth-child(3){animation-delay:2s}.demo5 span{color:var(--ink);border:0;background:#ffd98e;animation:bob 2s steps(5) infinite}.demo5 span:last-child{animation-delay:-1s;background:var(--mint)}
+@keyframes shuff{from{flex-grow:1}to{flex-grow:3}}@keyframes meter{to{height:79px}}@keyframes unfold{0%,100%{max-height:0}20%,80%{max-height:36px}}@keyframes routeIt{0%{background:#fcbd71;color:#16162b}33.33%{background:#14142c;color:#7beccc}}
+#stage:not(.land) #fire{z-index:-1;opacity:.72;mask-image:linear-gradient(black 0%,#0008 12%,#0003 29% 80%,#0007 88%,black 96%)}
+#stage:not(.land) #sky{filter:none}#stage:not(.land):before{background:linear-gradient(90deg,#0d1126f0,#11122ad4 44%,#171535a6),linear-gradient(#111129af,#11112935 53%,#15112baf)}
+#stage .narrow .stack>.file button{min-height:60px}
+#dialog[data-type=c] #res .refGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px 22px!important}#dialog[data-type=c] #res .refGrid a{font-size:19px!important}
+#dialog[data-type=c] #res pre{font-size:21px}#screen:has(.compact){min-width:320px}
+
+
+#stage .chip:hover,#stage .chip.on:hover{color:#14142d;background:#ffe49c}#stage .alt:hover{color:#14142d}#stage .mock .act:hover{color:#16162b}#overlay .lex b{font-size:20px}
+</style><script>/*The MIT License
 
 Copyright © 2010-2023 three.js authors
 
@@ -782,7 +849,7 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
 <body><div id="stage">
 <canvas id="sky" width="480" height="270"></canvas><canvas id="fire" width="480" height="270"></canvas>
 <div id="base">
-<header><div class="brand">像素夜校 <span id="chapter" class="accent"></span></div><div class="row"><button data-k="o"><kbd>O</kbd>目录</button><button data-k="e"><kbd>E</kbd>三维实验</button><button data-k="c"><kbd>C</kbd>资料包</button><button data-k="n"><kbd>N</kbd>讲稿</button><button data-k="f"><kbd>F</kbd>全屏</button></div></header>
+<header><div class="brand">像素夜校 <span id="chapter" class="accent"></span></div><div class="row"><button data-k="o"><kbd>O</kbd>目录</button><button data-k="g"><kbd>G</kbd>词典</button><button data-k="e"><kbd>E</kbd>三维实验</button><button data-k="c"><kbd>C</kbd>资料包</button><button data-k="n"><kbd>N</kbd>讲稿</button><button data-k="f"><kbd>F</kbd>全屏</button></div></header>
 <main id="page"></main>
 <footer><div class="row"><button data-k="arrowleft" id="prev" aria-label="上一页">←</button><span id="counter"></span><button data-k="arrowright" id="next" aria-label="下一页">→</button></div><div id="dots"></div><div class="row"><button data-k="d" id="do"></button><button data-k="r"><kbd>R</kbd>重置</button><button data-k="h"><kbd>H</kbd>帮助</button></div></footer>
 </div>
@@ -843,22 +910,55 @@ function landscape(){
  rect(210,187,3,2,glint);rect(220,187,3,2,glint);rect(211,194,14,2,pink);
  rect(0,244,480,26,'#0e1029');rect(0,243,480,1,'#51345c')
 }
-landscape();const artUrl=sky.toDataURL();
+landscape();const artUrl=sky.toDataURL();stage.style.setProperty('--vista','url('+artUrl+')');
+function skyline(t){
+ const onCover=stage.classList.contains('land'),color=stage.style.getPropertyValue('--glow')||glint;
+ let dot=(x,y,w,h,col)=>rect(x,y,w,h,col,anim);
+ if(!onCover){
+  let tx=Math.floor((t*.036)%795)-230;
+  for(let j=0;j<4;j++){let x=tx+j*56;
+   dot(x,225,55,14,'#16122d');dot(x+2,224,51,1,'#ff9588');dot(x+1,226,53,3,'#7370a8');
+   for(let n=0;n<7;n++)dot(x+4+7*n,230,5,4,n%3?color:'#ffbd64');
+   dot(x,236,55,1,'#ee645f');dot(x+5,239,6,2,dark);dot(x+42,239,6,2,dark)
+  }
+  dot(tx+222,230,4,5,'#ffce71');dot(tx+226,232,21,2,'#ffdc7755');
+  for(let j=0;j<16;j++){let x=(t*.015+j*43)%490-10,y=92+Math.sin(t*.001+j*4)*55+j*4;dot(x,y,2,2,'#ffdf8d')}
+ }else{
+  let x=277+(t*.008%150),y=69-Math.sin(x*.17)*6;
+  for(let n=0;n<3;n++){let q=(t*.016+n*23)%58,xn=273+n*78+Math.sin(q*.12)*7,yn=143-q;dot(xn,yn,3,2,color);dot(xn+2,yn-5,1,6,color);dot(xn+3,yn-5,2,1,color)}
+  for(let k=0;k<10;k++){let px=(k*17+t*.009)%145+294,py=219+k%5*3;dot(px,py,5+k%4,1,'#fec29699')}
+  if(t%11000<3500){let s=(t%11000)*.076;for(let j=0;j<18;j++)dot(465-s+j*2,29+s*.22-j*.44,2,1,'#ffe4ac77');dot(465-s,29+s*.22,3,2,'#fff2c7')}
+ }
+}
+function pulse(x,y,count=10){
+ if(lite||!lab||!dialog.hidden||document.hidden)return;
+ for(let i=0;i<count;i++){let s=document.createElement('i'),theta=6.283*i/count,dist=26+Math.random()*50;
+ s.className='pixbit';s.style.cssText='left:'+x+'px;top:'+y+'px;background:'+['var(--glow)','#ffe096','#f47e64','#b193ea'][i%4];stage.append(s);
+ s.animate([{transform:'scale(1)'},{transform:'translate('+Math.cos(theta)*dist+'px,'+(Math.sin(theta)*dist+8)+'px) scale(.2)',opacity:0}],{duration:410,easing:'steps(10)'}).onfinish=()=>s.remove()}
+}
+document.addEventListener('pointerdown',e=>{if(e.target.closest('#base button,#page a,#cover,#page .box>.bar')){let r=stage.getBoundingClientRect();pulse((e.clientX-r.left)*1440/r.width,(e.clientY-r.top)*810/r.height)}});
+function playChange(){
+ if(lite||!lab)return;
+ let elm=$('#page .inside')||$('#page #log')||$('#page #out')||$('#page #mix')||$('#page #skillcode')||$('#page #long')||$('#page #pic')||$('#page #sample');
+ if(elm && !elm.matches('#sample') && !elm.querySelector('input') && !elm.querySelector('#slip'))elm.animate([{opacity:.62,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:245,easing:'steps(8)'})
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&lab)skyStart()});
+
 let lastDraw=0;function night(t){
- if(document.hidden||!stage.classList.contains('land')||!lab||lite){return}
- if(t-lastDraw>58){
+ if(document.hidden||!lab||lite){return}
+ if(t-lastDraw>(stage.classList.contains('land')?57:80)){
  lastDraw=t;anim.clearRect(0,0,480,270);
  for(let [x,y,p] of ss){let n=Math.sin(t*.0016+p*5);if(n>-.3)rect(x,y,1,1,'#fff5d4',anim);if(n>.96&&p>4){rect(x-1,y,3,1,'#ffdfa4',anim);rect(x,y-1,1,3,'#ffdfa4',anim)}}
  for(let [x,y,p] of lights)if(x<248&&Math.sin(t*.001+p*3)>.6)rect(x,y,2,2,'#fff2b5',anim);
  for(let i=0;i<7;i++){let x=(t*.012+i*7)%550-28;let y=54+Math.sin(t*.001+i)*3+i*2;let flap=Math.floor(t/170)%2;rect(x,y,2,1,dark,anim);rect(x-1,y-1+flap,1,1,dark,anim);rect(x+2,y-1+flap,1,1,dark,anim)}
  for(let i=0;i<14;i++){let h=(Math.sin(t*.006+i*.62)+1)*3;rect(340+3*i,113-h,2,2+h,'#86ffdb',anim)}
- if(t%4500<300)rect(210,187,14,2,dark,anim)
+ skyline(t);if(t%4500<300)rect(210,187,14,2,dark,anim)
  }artFrame=requestAnimationFrame(night)
 }
 function box(title,html){return '<div class="box"><div class="bar"><span>'+title+'</span><span class="lamps"><i></i><i></i><i></i></span></div>'+html+'</div>'}
 function btn(name,id='main',cls='action'){return '<button class="'+cls+'" id="'+id+'">'+name+'</button>'}
 function opts(a){return '<div class="opt">'+a.map(s=>'<button>'+s+'</button>').join('')+'</div>'}
-function choose(fn,sel='.opt button',start=0){let bs=all('#page '+sel),pos=start;function pick(i){pos=i;bs.forEach((b,n)=>{b.classList.toggle('on',n===i);b.setAttribute('aria-pressed',n===i)});fn(i)}
+function choose(fn,sel='.opt button',start=0){let bs=all('#page '+sel),pos=start;function pick(i){pos=i;bs.forEach((b,n)=>{b.classList.toggle('on',n===i);b.setAttribute('aria-pressed',n===i)});fn(i);playChange()}
  bs.forEach((b,i)=>b.onclick=()=>pick(i));pick(pos);doIt=()=>pick((pos+1)%bs.length)}
 function bind(fn){doIt=$('#main').onclick=fn}
 function range(title,id,min,max,val){return '<label class="range"><span>'+title+'<output id="'+id+'Out">'+val+' px</output></span><input type="range" id="'+id+'" min="'+min+'" max="'+max+'" value="'+val+'"></label>'}
@@ -1059,7 +1159,7 @@ add('读懂一份 SKILL.md',3,'读下一段',
 '用两道题检验触发范围。“帮我查招新页的手机按钮”适用。“帮我翻译一封邮件”不适用。验证是否选对技能，再验证结论是否正确。',
 ()=>{
  split(left('看懂 SKILL.md','顶部写名称和使用时机，正文写步骤和交付要求。',opts(['触发','执行','交付','看报告'])+'<p id="ex" class="note"></p>'+btn('下载 SKILL.md','skill','alt')),box('campus-review　/　SKILL.md','<div class="inner"><pre id="skillcode" style="font-size:25px"></pre></div>'));
- choose(i=>{$('#skillcode').textContent=[skillText.split('# 校园')[0],skillText.split('# 校园活动页检查\n\n')[1].split('4. ')[0], '4. '+skillText.split('4. ')[1],'示例报告　/　修改前的按钮\n\n位置　style.css 中的 button\n复现　320px，替换成长文案\n现象　末尾文字被截断\n期望　文字完整，按钮自动增高\n修法　允许换行，取消固定高度\n\n手机真机检查　未验证'][i];$('#ex').textContent=['name 要和文件夹同名。description 说清什么时候用。','让 AI 按相同条件逐项检查。','没有测试环境，就把这一项写成未验证。','下一页亲手复现这条报告里的问题。'][i]});$('#skill').onclick=()=>save('SKILL.md',skillText)
+ choose(i=>{$('#skillcode').textContent=[skillText.split('# 校园')[0],skillText.split('# 校园活动页检查\n\n')[1].split('4. ')[0], '4. '+skillText.split('4. ')[1],'示例报告　/　修改前的按钮\n\n位置　style.css 中的 button\n复现　320px，替换成长文案\n现象　末尾文字被截断\n期望　文字完整，按钮自动增高\n修法　允许换行，取消固定高度\n\n手机真机检查　未验证'][i];$('#ex').textContent=['name 要和文件夹同名。description 说清什么时候用。','让 AI 按相同条件逐项检查。','没有测试环境，就把这一项写成未验证。','跟着审查报告，去找被截断的文字。'][i]});$('#skill').onclick=()=>save('SKILL.md',skillText)
 });
 add('截图反馈与局部修改',3,'复现与修复',
 '现在模型交了一版，右侧短文案很好看。如果运营同学突然把按钮改成一长串字，会发生什么？请先指出现象，再说修法。把截图、复现条件和不许变的部分一起交给 AI。',
@@ -1079,7 +1179,7 @@ add('验收 AI 的交付',3,'切换测试',
 });
 add('从本地到上线',2,'查看下一步',
 '网址和电脑里的路径有什么区别？file 开头通常打开的是你自己设备上的文件。要让同桌也能打开，需要把网页用到的文件发布到一个可以访问的站点。',
-'按 D 看三个地方的职责。请学生区分源代码、发布文件、真实预约数据。把你之前遇到的私有站点当案例，在自己账号能打开，并不代表同学也能打开。',
+'按 D 看三个地方的职责。请学生区分源代码、发布文件、真实预约数据。用这份课件曾经需要登录的情况举例，在自己账号能打开，并不代表同学也能打开。',
 'GitHub 可以存源码和版本。Netlify 可以托管静态文件。手动部署不会天然跟随每次代码提交更新。要收集真实预约，另需可靠的服务端与数据存储，并确认收集范围。',
 ()=>{
  split(left('一个链接怎么交？','把源码保存、网页上线和真实收单分开看。',list(['本地预览','GitHub 保存版本','Netlify 发布网页'])),terminal('交付检查　/　静态项目'));
@@ -1189,7 +1289,7 @@ add('用证据评价设计',2,'逐项互评',
 });
 add('带走你的第一个项目',1,'导出项目',
 '下课后找一个真实的需求。可以是给社团招一名成员，也可以是为毕业展约一个时间。先把用户要做的事说清楚，再让 AI 出第一版。你自己试完，才能决定能不能发出去。',
-'按 D 把资料包下载到本机，或按 C 浏览指令。解压后双击 index.html。第 18 页的问题版在 exercise 文件夹里。课后交一张改前和一张改后的截图，再附上同学的一句真实反馈和你给 AI 的修改指令。',
+'按 D 把资料包下载到本机，或按 C 浏览指令。解压后双击 index.html。第 25 页的问题版在 exercise 文件夹里。课后交一张改前和一张改后的截图，再附上同学的一句真实反馈和你给 AI 的修改指令。',
 '收尾提问，哪条要求你会写进项目约定？哪套检查值得变成可复用的 Skill？等一位同学回答再结束。',
 ()=>{
  page.innerHTML='<div class="hero"><span class="tag">课后练习</span><h1 style="font-size:89px">带走你的<br><em>第一个项目</em></h1><p class="lead">交两张改前改后的截图，<br>附上同伴的原话和你给 AI 的修改指令。</p><div class="row">'+btn('下载练习项目　↓')+'<button class="alt" data-k="c">查看指令与资源</button></div></div>';bind(exportKit)
@@ -1205,7 +1305,7 @@ const files=()=>({
  'README.md':'# 回声校园音乐节\n\n解压整个文件夹，再双击 index.html。6 月 21 日 19:30，东操场南门集合，免费。活动为虚构案例，所有预约都是本地模拟，不保存记录。\n\n用编程助手打开整个项目，先请它阅读 README.md 与 AGENTS.md。技能在 .agents/skills/campus-review/SKILL.md。用普通聊天工具也可以直接粘贴技能正文和文件内容。\n\n## 练习\n1. 勾选模拟断网，提交一次，再试一次。\n2. 打开 exercise/index.html，在 320px 下复现按钮截断，截图交给 AI，要求只改 exercise/style.css。和根目录的正常版本对比，再测试 390、1280px。先不用点击预约，刷新页面可恢复长文案。\n3. 让 AI 改成旧书交换会，保留状态逻辑。\n4. 用 Tab 和 Enter 走完预约，交改前改后截图和同伴原话。\n\n发布只需入口 HTML、CSS、JS 和 assets/。不要上传个人资料。\n',
  'AGENTS.md':projectRules,'.agents/skills/campus-review/SKILL.md':skillText,
  'prompts.md':prompts.map(([h,t])=>'## '+h+'\n\n'+t).join('\n\n')+'\n\n## 开源工具用法\n'+refs.map(r=>r[1]+'\n'+r[3]).join('\n\n')+'\n\n可选的联网命令（先核实来源、权限与运行环境）\n\n'+cmds.join('\n\n'),
- 'resources.md':links.map(([s,u])=>'- ['+s+']('+u+')').join('\n'),
+ 'field-guide.md':talkExtras(),'glossary.md':glossary.map(a=>'## '+a[0]+'\n'+a[1]).join('\n\n'),'resources.md':links.map(([s,u])=>'- ['+s+']('+u+')').join('\n'),
  'review.md':'# 交付验收\n\n|场景|现象与截图|通过 / 失败 / 未验证|\n|---|---|---|\n'+['320px 长文案','390px 手机','1280px 桌面','加载失败','键盘操作','等待时重复点击','失败并重试','成功反馈','无登录访问'].map(x=>'|'+x+'| | |').join('\n')+'\n\n同伴原话：\n\n修改指令：\n\n改前 / 改后：\n'
 });
 function exportKit(){
@@ -1222,9 +1322,118 @@ function exportKit(){
  save('echo-workshop.zip',new Blob([...bins,...index,block(22,[[0,0x06054b50,4],[8,count],[10,count],[12,size,4],[16,offset,4]])]));toast('已请求下载。解压后双击 echo 中的 index.html')
 }
 
-const spans=slides.map((s,i)=>slides.slice(0,i).reduce((a,b)=>a+b.time,0)),assignments=[0,2,2,3,7,4,6,8,9,10,5,16,5,5,14,14,14,15,16,2,17,18,19,20];
-const codeList=[['index.html',htmlFile],['style.css',cssFile],['app.js',jsFile],['AGENTS.md',projectRules],['SKILL.md',skillText]];
-function note(i){let s=slides[i];return '<p>'+s.say+'</p><p><b class="sun">现场操作　</b>'+s.how+'</p><p><b class="accent">讲到这里　</b>'+s.point+'</p>'}
+
+// Teaching modules
+const openURL=(title,url)=>'<a class="jump" href="'+url+'" target="_blank" rel="noopener noreferrer">'+title+' ↗</a>';
+const galleries=[
+ ['Lapa Ninja','活动首页','Event → Kikk Festival 2025','https://www.lapa.ninja/category/event/','从整页截图抄下栏目顺序。先遮住颜色，只看活动名、入口和票价隔了几屏。','画出两种栏目顺序，把免费和预约放到第一屏，不编嘉宾。'],
+ ['Siteinspire','网格排版','Styles → Grid Layout','https://www.siteinspire.com/websites/category/grid-layout','顺着文字左边缘画一条竖线。主图占几列？标题、日期和按钮有没有对齐？','宽屏按 7∶5 分栏，标题、日期、预约左对齐。手机把图放到按钮下面。'],
+ ['Awwwards','交互动效','Music & Sound / Animation','https://www.awwwards.com/websites/','打开作品，录三秒自己的操作。分清触发、运动对象和结束位置，试着跳过开场。','点预约后只让票根从下方移入，文字固定。减少动态效果时直接显示。'],
+ ['One Page Love','局部模块','Sections → FAQ','https://onepagelove.com/section/faq','FAQ 是常见问题。看哪些答案默认展开，入口是否容易找到。先猜学生最常问的事。','把费用写在按钮上。其余问题折叠，键盘也能展开，未知政策标待确认。'],
+ ['Mobbin','操作流程','Web → 搜索 Checkout','https://mobbin.com/','找结账或确认流程，按点击前、等待、完成排成三格。部分素材需账号或订阅。','把购物场景换成免费预约，删除付款。列出失败时保留的输入和重试方式。'],
+ ['Curated','拼一页参考','Websites / Sections','https://curated.design/','整站看风格，局部看标题和按钮。只收两条相容的规则，避免每一段都换一套字体。','取 A 的留白、B 的单按钮。统一深蓝背景和暖黄强调色。画面、文案全部重做。']
+];
+const tools4=[
+ ['视觉方向','frontend-design','Anthropic','anthropics/skills','130 万','用 frontend-design，先画两版音乐节首页。一版像独立唱片店，一版像纸质票根。文案和入口完全相同，先列区别再实现。','问新生第一眼看到了什么。若两版仅换色，要求换构图。',refs[0][5]],
+ ['配色与字阶','ui-ux-pro-max','NextLevelBuilder','nextlevelbuilder/ui-ux-pro-max-skill','52 万','用 ui-ux-pro-max 给夜场活动定一套颜色、标题和正文的字号、间距及按钮状态。输出具体数值，解释为什么适合手机。','核对中文字体和对比度。运行仓库里的检索脚本需 Python 3。','https://github.com/nextlevelbuilder/ui-ux-pro-max-skill'],
+ ['审查界面代码','web-design-guidelines','Vercel Labs','vercel-labs/agent-skills','100 万','用 web-design-guidelines 审查 index.html、style.css 和 app.js，优先找焦点不可见、表单无标签和动效问题。附文件与行号，先别改。','打开对应文件，复现后再改。静态检查不能证明鼠标和键盘都能用。',refs[1][5]],
+ ['浏览器实测','agent-browser','Vercel Labs','vercel-labs/agent-browser','220 万','用 agent-browser 打开我给的本地预览地址。用测试数据模拟失败、再重试。在 320 和 1280px 截图，报告每一步的按钮文案。','另需浏览器工具与运行环境。仅在测试页操作，拿不到截图就写未验证。','https://github.com/vercel-labs/agent-browser']
+];
+const directories=tools4.map(t=>'https://skills.sh/'+t[3]+'/'+t[1]);
+const install4=tools4.map(t=>'npx skills add '+t[3]+' --skill '+t[1]+' -a codex');
+links.unshift(...galleries.map(a=>[a[0]+' · '+a[1],a[3]]),['KIKK 2025 · 活动站存档','https://www.lapa.ninja/post/kikk-2025/'],['skills.sh · 安装榜','https://skills.sh/'],...tools4.map((a,i)=>[a[1]+' · 用量',directories[i]]),['UI UX Pro Max · 源码',tools4[1][7]],['agent-browser · 源码',tools4[3][7]],['浏览器调试 · MDN','https://developer.mozilla.org/zh-CN/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools']);
+const talkExtras=()=>['# 灵感站练习',...galleries.map(a=>'## '+a[0]+' · '+a[1]+'\n'+a[3]+'\n'+a[2]+'\n'+a[4]+'\n试着问 AI　'+a[5]),'# 选择 Skill','安装量是 skills.sh 的调研快照，随时会变化。按任务选一项。先读仓库与脚本，确认许可、依赖和安装位置。联网命令在装有 Node.js 和 npx 的项目终端中使用。',...tools4.map((a,i)=>'## '+a[1]+' · '+a[0]+'\n'+a[7]+'\n'+directories[i]+'\n'+install4[i]+'\n'+a[5]+'\n'+a[6])].join('\n\n');
+add('网页怎样工作',2,'跟着请求走',
+'我点一下免费预约，手机出现一张票。同桌的手机会少一个名额吗？先别急着回答。我们要把屏幕上看得见的东西，和学校真正收到的记录分开。',
+'按 D 逐段点亮路径。让一位同学演浏览器，另一位当后台，用一张纸当名单。第一遍只在屏幕改字，第二遍真的把名字记到纸上。',
+'浏览器负责呈现，前端处理界面操作，后端按规则处理请求，数据库存记录。今天的文件只做本地模拟。',
+()=>{
+ let a=[['浏览器','把文件变成一页','地址栏里的网址告诉浏览器到哪里取内容。双击本地 HTML 时，它也可以直接读电脑里的文件。'],['前端','你能看见和操作的部分','标题、颜色和按钮都在这里。点完把按钮改成“成功”，只说明屏幕上的文字变了。'],['接口与后端','向服务器发出请求','API 是双方约定好的沟通方式。前端按约定发活动编号，后端检查资格、余票和重复预约。'],['数据库','保存可以再查到的记录','真实服务写入记录，再把预约结果传回来。换台设备还能查到，才有证据说明结果保存了。']];
+ split(left('点完，谁记住了？','今天先做一个能在浏览器里试用的原型。',list(a.map(x=>x[0]))),box('一次真实预约　/　示意','<div class="inside"><div id="pathway">'+['浏览器','前端','后端','数据库'].map((n,i)=>'<div><i class="nodeIcon n'+i+'"></i>'+n+'</div>').join('')+'</div><div id="flowText"></div></div>'));
+ choose(i=>{all('#pathway div').forEach((b,j)=>b.classList.toggle('lit',j<=i));$('#flowText').innerHTML='<h3 class="accent">'+a[i][1]+'</h3><p>'+a[i][2]+'</p><div class="note">'+(i<2?'课堂原型到前端为止，断网可用。':'真实预约还要处理失败、权限和重复提交。')+'</div>'},'.file button')
+});
+add('从零打开第一版',2,'切换做法',
+'如果今天只有一个聊天框，先要一个单文件。编程助手能在你打开的目录里读写多份文件，适合继续改已有网页。先分清工具能不能看到文件，免得对着空白聊天框说“帮我改刚才那个项目”。',
+'按 D 看三种交付。点复制拿到起步指令。模拟第一次收到压缩包，追问应该双击哪一个文件。若现场没有电脑，用 C 进入项目源码，直接对照三类文件。',
+'单文件直接预览。项目解压完整再打开。碰上工程项目先读说明，找运行命令和构建产物。',
+()=>{
+ split(left('文件怎么打开？','先看 AI 交给你的是什么。',list(['只有一个聊天框','拿到整个文件夹','看见 package.json'])),terminal('打开方式　/　先判断交付物'),'narrow');
+ choose(i=>{let a=[['index.html','让 AI 把样式、脚本和插画都放进一个 HTML。下载后用浏览器打开。','只给代码？复制完整内容，去掉首尾的三个反引号，用纯文本保存为 index.html，检查末尾没有 .txt。'],['echo/','按 C 导出 ZIP，完整解压，用编程助手打开 echo 文件夹。双击里面的 index.html。','保留 assets 的相对位置。先问它读到了哪些文件，再下修改指令。'],['README → scripts','依赖是项目要用的外部工具或代码。终端是运行命令的窗口。先核对项目说明和命令用途。','若 scripts 里有 dev，且项目用 npm，装好可信依赖后可运行 npm run dev。打开终端给出的本机地址。']][i];setLog('<h3 class="accent">'+a[0]+'</h3><p style="margin:22px 0">'+a[1]+'</p><div class="note">'+a[2]+'</div><div style="margin-top:22px">'+(i<2?usePrompt(i+7,'复制起步指令'):btn('复制环境检查指令','env','alt'))+'</div>');if(i===2)$('#env').onclick=()=>copy('只读 README 和 package.json，解释依赖、支持的 Node.js 版本、包管理器、启动命令及其用途、构建目录。把不确定的单列出来，不执行命令。')},'.file button')
+});
+add('六个灵感网站',3,'换一个站',
+'我做网页一般会先找一个自己喜欢的网站。麻烦的是收藏了一整屏，真开始做的时候，连自己喜欢哪一点都说不出。今天把浏览器收藏夹改成按问题来找。',
+'按 D 切换网站，演示每个入口的检索词。只要同学能说出想借什么就停下来，复制右边的说法。现场联网可以点原站，断网直接进入下一页的拆解。',
+'找整页看 Lapa Ninja，判断对齐看 Siteinspire，找动效看 Awwwards。流程、局部和混合参考各有用处。具体筛选和账号要求可能变化。',
+()=>{
+ split(left('去哪找参考？','',list(galleries.map(a=>a[0]+'　'+a[1]))),box('灵感书签　/　点站名联网打开','<div id="shelf" class="inside"></div>'),'narrow');
+ choose(i=>{let a=galleries[i];$('#shelf').innerHTML='<div class="row" style="justify-content:space-between"><h3>'+openURL(a[0],a[3])+'</h3><span class="tag">'+a[1]+'</span></div><p class="px sun">'+a[2]+'</p><div class="demos demo'+i+'"><small>课堂示意</small>'+['<strong>06.21</strong><div class="vinyl"></div>','<i></i>'.repeat(6),'<i></i>'.repeat(11),'<b>＋　需要买票吗？</b><p>免费，请先预约。</p>','<span>确认</span><span>提交中</span><span>已成功</span>','<span>A 留白</span>＋<span>B 主按钮</span>'][i]+'</div><p>'+a[4]+'</p><div class="quote">'+a[5]+'</div><button class="alt" id="idea">复制这条要求</button>';$('#idea').onclick=()=>copy(a[5])},'.file button')
+});
+add('把参考拆成自己的',2,'切换参考',
+'拿 KIKK 2025 的存档举例。它把主页、讲座、日程分开，还留有票价和订阅等模块。我们只有一场免费演出，直接照搬会多出一堆没必要的导航。',
+'按 D 看三幅原创草图。先用手遮掉大图，读文字。请大家说出 A 和 B 各借一件什么东西。第三版点“免费预约”，看结果能不能直接读懂。',
+'保留可解释的关系，比如图文比例、按钮位置和信息顺序。舍弃不适合需求的栏目，图形与文案使用自己的素材。',
+()=>{
+ split(left('从参考到自己的','',opts(['唱片海报','检票凭证','组合成品'])+'<p class="blurb" id="take"></p><p class="sub">真实案例　'+openURL('KIKK 2025 存档','https://www.lapa.ninja/post/kikk-2025/')+'</p>'+btn('复制组合要求','blend','alt')),box('三张原创草图　/　同一场音乐节','<div id="mix"></div>'));
+ choose(i=>{$('#take').textContent=['借用大标题和一张主图。很有气氛，但具体时间和入口藏在哪里？','借用票根上紧挨着的时间和地点。信息很好找，还缺少让人记住的图形。','保留 A 的视觉重心和 B 的信息分组。校内免费场，删掉多档票价和订阅。'][i];$('#mix').innerHTML=i===0?'<div class="poster"><div class="vinyl"></div><div><small>校园现场　/　VOL. 06</small><h2>回声<br>音乐节</h2><b>06.21</b></div></div>':i===1?'<div class="stub"><div class="ticket"><small>ECHO　　ADMIT ONE</small><h3>回声校园音乐节</h3><p>6 月 21 日　19:30<br>东操场南门　免费</p><div class="bars"></div></div></div>':mock({act:true});if(i===2)demoReserve()});
+ $('#blend').onclick=()=>copy('参考 A 的大标题和单一主图，参考 B 的时间地点分组。把这两条规则用在回声校园音乐节上，删除票价档位与订阅，换成我提供的真实资料和原创插画。先画窄屏线框图，说明你舍弃了什么。')
+});
+
+add('一起拼一条指令',3,'换一套要求',
+'很多人说我不会写提示词。先把这个问题换一下，如果你把设计交给一位没来过学校的同学，你会交代哪几件事？我会告诉他看的人是谁，事情什么时候发生，做成什么样算完成。',
+'请同学各选一个选项。换人群时看按钮文案，换版式时看信息位置。展开完整指令，读出每个能验收的要求。下一页演示少写条件的后果。',
+'同一份资料也可以做出两张目的不同的网页。指令要能随目标一起变。右边的预览和文字由本地规则拼装。',
+()=>{
+ let state=[0,0,0],groups=[['对象',['未领票新生','已领票观众']],['构图',['左文右图','票根排版']],['动效',['票根滑入','直接出现']]];
+ split(left('把要求拼起来','',groups.map(([g,a],k)=>'<div class="opt recipe"><b>'+g+'</b>'+a.map((s,i)=>'<button data-r="'+k+'" data-v="'+i+'">'+s+'</button>').join('')+'</div>').join('')+'<div class="row">'+btn('看完整指令','see')+btn('复制','dup','alt')+'</div><small class="dim">本地预览，用选项直接拼成指令。</small>'),box('首屏草图　/　点主按钮验证反馈','<div id="sample"></div>'));
+ let statement; function draw(){let [a,b,c]=state,title=a?'入场指引':'回声音乐节',label=a?'查看入口':'免费预约',reply=a?'从东操场南门入场，请备好票码。':'模拟预约成功，东操场南门见。';
+ statement='请为'+(a?'已经领票的观众设计入场指引，方便他们找到入口':'从群链接打开的新生设计预约首页，方便他们免费领票')+'。回声校园音乐节，6 月 21 日 19:30，东操场南门，免费。'+(b?'用票根版式，深蓝字、奶油纸底，时间地点放一组。':'宽屏左文右图，右侧原创像素夜景，手机上按钮排在插画之前。')+'只给一个主按钮“'+label+'”。点击后'+(c?'直接显示':'用 240 毫秒从下方滑入')+'提示“'+reply+'”。减少动态效果时直接显示。交付能离线打开的单个 index.html，不连接真实服务。用键盘和 320px 窄屏检查后再交付，没验证的地方要说明。';
+ all('[data-r]').forEach(b=>{b.classList.toggle('on',+b.dataset.v===state[b.dataset.r]);b.setAttribute('aria-pressed',b.classList.contains('on'))});
+ $('#sample').innerHTML='<div class="sketch '+(b?'paper':'')+'"><small>回声校园音乐节　/　免费</small><h2>'+title+'</h2><p>6 月 21 日　19:30<br>东操场南门</p><button id="simulate">'+label+'</button><div role="status" id="response"></div></div>';
+ $('#simulate').onclick=()=>{let r=$('#response');r.textContent=reply;if(!lite&&!c)r.animate([{transform:'translateY(24px)',opacity:0},{}],{duration:240,easing:'ease-out'})}}
+ all('[data-r]').forEach(b=>b.onclick=()=>{state[b.dataset.r]=+b.dataset.v;draw()});$('#see').onclick=()=>{popup('把这段交给 AI','<p>'+esc(statement)+'</p>'+btn('复制完整指令','takeText'),'recipe');$('#takeText').onclick=()=>copy(statement)};$('#dup').onclick=()=>copy(statement);
+ let turnNo=0;doIt=()=>{if(turnNo%4===3)return $('#see').click(),turnNo++;let i=turnNo++%4;state[i]=1-state[i];draw()};draw()
+});
+add('动效也能写清楚',2,'播放下一种',
+'如果我说“做得丝滑一点”，设计师得猜五件事。什么时候动，动什么，往哪儿动，动多久，结束之后停在哪儿？这五件事你都能从一段录屏里看出来。',
+'按 D 比较匀速、减速和直接显示，也可以拖动时长再按播放。让同学找哪种会耽误阅读。按 E 看相同位移的三种曲线。',
+'数字只是本例的起点。重要结果先给文字，动画用于提示变化。用户希望减少动态效果时，保留结果、跳过移动。',
+()=>{
+ split(left('让谁动，动多久？','',opts(['匀速','减速','不移动'])+range('时长','dur',100,1100,240)+'<p class="note" id="moveTip"></p><div class="row">'+btn('重播','play')+btn('复制动效要求','copyFx','alt')+'</div>'),box('预约成功　/　票根入场','<div class="chute"><div id="slip"><span>回声音乐节　/　模拟票</span><h2>预约成功</h2><p>06.21　19:30　东操场南门</p><div class="bars"></div></div></div>'));
+ let index=0,ms=240,tx='',active;function play(){active?.cancel();let no=index===2||lite;let tip=no?'立即显示，保留结果。':(index?'先快后慢，轻轻停住。':'相同时间走过相同距离。');$('#moveTip').textContent=tip;tx='当预约确认成功时，立即报告结果。'+(no?'票根直接出现。':'票根从下方 56px 处移入，用时 '+ms+'ms，使用 '+(index?'ease-out':'linear')+'。')+'禁止循环和自动播放声音。遵守 prefers-reduced-motion，减少动效时直接显示。';if(!no)active=$('#slip').animate([{transform:'translateY(56px)',opacity:.15},{transform:'none',opacity:1}],{duration:ms,easing:index?'ease-out':'linear'});else if(!lite)$('#slip').animate([{opacity:0},{opacity:1}],{duration:1})}
+ wire('dur',v=>{ms=v;play()},' ms');choose(i=>{index=i;play()});$('#play').onclick=play;$('#copyFx').onclick=()=>copy(tx)
+});
+add('看一次 Skill 审查',2,'揭示下一步',
+'为了看一个技能是不是真的帮了忙，我准备了一个故意做坏的按钮。不要告诉它答案，只告诉它任务范围。读报告时先找具体位置，再找一条能当场重复的动作。',
+'按 D 展开规则、示例证据和修复意见。请同学挑出没有证据的说法。下一页再用普通浏览器复现。这里展示的是教学示例，课件没有调用外部模型。',
+'让助手先做只读审查，批准具体修改后再写代码。报告中的“未验证”告诉你还缺哪一步。',
+()=>{
+ let log=[['你发给助手','使用 $campus-review，只读 exercise/ 里的预约页。先复述检查条件，再逐项检查，暂时别改。','如果它直接开始重写，先停下来，要求只输出问题清单。'],['规则来自哪里？','项目里的 SKILL.md 要求用长文案测试 320、390、1280px，记录实际现象和未验证项。','让它说出规则来自哪个文件。答错了，先排查技能目录。'],['示范证据','320px 下，按钮内容宽约 343px，可用宽约 280px。390px 下可以放下。问题在 exercise/style.css 的窄屏规则。','数字为课堂环境示例。不同系统字体会改变测量值。'],['缩小修改范围','只改 exercise/style.css。允许按钮换行、高度根据文字撑开，保留配色和字号。用三种宽度复测。','未验证项包括真机字体和真实预约服务。']];
+ split(left('报告可信吗？','',list(['下达只读任务','核对检查规则','索要复现证据','只批准一处修改'])+btn('复制当前要求','handoff','alt')),terminal('审查过程　/　预制对话示例'),'narrow');choose(i=>{let [a,b,c]=log[i];setLog('<h3 class="accent">'+a+'</h3><p style="margin:24px 0">'+b+'</p><div class="note">'+c+'</div>');$('#handoff').onclick=()=>copy([b,'先告诉我读取了哪份 Skill 以及检查条件。','按 320、390、1280px 测量按钮可用宽度和内容宽度，给出证据和问题位置。没运行请写未验证。',b][i])},'.file button')
+});
+add('网页坏了怎么问',1,'换一种故障',
+'请把“网页坏了”说得像一份能复现的现场记录。先说你做了什么，再说你以为会看到什么，最后说实际看到什么。把这三件事说完整，AI 才有机会缩小范围。',
+'按 D 选故障。指给大家看错误提示里哪一段最有用。桌面浏览器常可按 F12 打开开发者工具。Network 看请求，Console 看脚本消息。',
+'只发必要信息。把截图中的个人资料、登录信息和密钥遮住。先让 AI 提出一个验证办法，再让它改。',
+()=>{
+ let a=[['图片裂了','Network　/　网络','GET  /assets/night.png　404','服务器没找到这个地址。先看文件是否传了、大小写是否相同，再查引用路径。','线上图片请求返回 404。请对照目录和路径，指出差异。先不要换图。'],['按钮没反应','Console　/　控制台','TypeError: Cannot read properties of null','脚本想读取一个空值。检查它要找的按钮是否存在、名称是否一致、运行时页面是否已加载。','点预约没有反馈。请定位控制台第一条异常和行号，检查选择器及脚本执行时机。先说明原因。'],['发出去要登录','无痕窗口　/　校外访问','Sign in to view this site','文件路径、测试链接和正式网址不同。先确认给同学的链接，再查站点访客范围。','我能打开，同学需要登录。请区分正式网址、部署预览和站点权限，列出只读检查步骤。']];
+ split(left('报错发哪段？','',list(a.map(x=>x[0]))),terminal('排查演练　/　常见现象示例'),'narrow');
+ choose(i=>{let [,t,e,d,q]=a[i];setLog('<h3>'+t+'</h3><pre class="badlog">'+e+'</pre><p>'+d+'</p><div style="margin-top:24px">'+btn('复制排查指令','fault','alt')+'</div>');$('#fault').onclick=()=>copy(q+' 示例提示为 '+e+'。请核对实际证据后再判断，不改无关文件。')},'.file button')
+});
+const original=slides.slice();
+original[14]={title:'四个热门 Skill',say:'先定任务再挑工具。假如我只想改配色，没必要把整个项目交给四个助手重写。先看这四个名字各自最适合交付什么。',how:'按 D 看四项。让同学看左边的任务猜产物，点右边的用法复制具体指令。联网可看源码和安装量，留意作者及同名项目。',point:'安装数来自 skills.sh 的调研快照，反映采用情况，不能代替效果评测。选一项试做，再看输出能否验收。',action:'换个技能',build(){
+ split(left('该用哪个 Skill？','',list(tools4.map(a=>a[0]))+'<small class="dim">skills.sh 安装量快照，非质量评分。</small>'),box('按任务选技能　/　Codex 示例','<div id="which" class="inside"></div>'),'narrow');
+ choose(i=>{let [goal,name,org,repo,num,prompt,check,url]=tools4[i];$('#which').innerHTML='<div><small class="dim">'+org+'　·　安装约 '+num+'</small><h3 class="accent">'+name+'</h3></div><div class="quote">'+prompt+'</div><div class="note">'+check+'</div><div class="row">'+btn('复制用法','skillask','alt')+btn('安装说明','ins','alt')+openURL('源码',url)+openURL('用量',directories[i])+'</div>';$('#skillask').onclick=()=>copy(prompt);$('#ins').onclick=()=>{popup(name,'<p>先核对 '+repo+' 的作者、许可和脚本。在有 Node.js 和 npx 的项目终端执行，按提示选项目范围。</p><pre>'+install4[i]+'</pre><p>'+['给它一份真实文案和视觉方向。','若需执行检索脚本，先检查 Python 3。','检查技能引用的规则文件是否完整。','还需要 agent-browser 命令行工具和可用的浏览器，安装技能本身不提供运行环境。'][i]+' 在助手的技能列表确认名称，然后新开对话调用 $'+name+'。</p>'+btn('复制命令','installCmd','alt')+'　'+openURL('先读项目说明',url),'cmd');$('#installCmd').onclick=()=>copy(install4[i])}},'.file button')
+}};
+const order=[0,24,10,11,25,12,2,1,26,27,4,28,3,5,6,7,8,29,9,13,14,15,16,30,17,18,20,31,19,21,22,23];
+const minutes=[1,2,3,1,2,1, 1,1,3,2,2,3,2, 2,2,2,2,2,2, 1,3,2,2,2, 2,2,1,1,1, 5,1,1];
+const sections=['网页入门','找参考与提需求','视觉与交互','Skill 实战','排错与上线','课堂挑战'];
+slides.splice(0,slides.length,...order.map((id,i)=>({...original[id],id,time:minutes[i],unit:[6,13,19,24,29,32].findIndex(n=>i<n)})));
+
+const glossary=[["浏览器 · 网址 · 域名","浏览器负责打开网页。网址是完整地址，域名是其中用于定位站点的名字。"],["HTML · CSS · JS","HTML 描述结构和内容，CSS 控制外观与排版，JavaScript 响应点击等事件。"],["前端 · 后端 · API","前端在用户一侧显示和交互。后端处理服务规则，API 约定双方怎样交换信息。"],["数据库 · 静态网页","数据库保存可查询的记录。静态站点提供预先准备的文件，也可以运行 JS、调用接口。"],["UI · UX","UI 指界面，UX 指用户从开始到完成任务的体验。能看到按钮和顺利拿到票是两回事。"],["首屏 · Hero · CTA","首屏是不用滚动就能看到的区域。Hero 是主视觉区。CTA 是引导用户采取行动的入口。"],["组件 · 线框图","同类按钮、卡片可以做成可复用的组件。线框图先用方块和文字安排结构。"],["像素 · 断点 · 响应式","px 是 CSS 的长度单位。空间改变时重新排版叫响应式布局。切换规则的位置叫断点。"],["仓库 · 提交 · 部署","仓库存项目和历史。提交保存一次改动记录。部署把能运行的版本放到访问地址上。"],["Node.js · npm · npx","Node.js 可在浏览器之外运行 JS。npm 管软件包。npx 可运行包提供的命令。"],["Markdown · AGENTS.md","Markdown 是纯文本标记格式。AGENTS.md 可给支持的助手提供项目约定。"],["提示词 · 智能体 · Skill","提示词交代这次任务。智能体能按授权使用工具。Skill 封装可重复的工作步骤。"],["localhost · HTTPS","localhost 通常指当前设备。HTTPS 是浏览器和网站之间加密传输的协议。"],["GitHub · Netlify","前者可托管源码和版本，后者可部署网站。发布成功后仍应确认访问范围。"]], talk=[["我也是直接让 AI 写代码。今天我会把电脑先借给你们看一个成品，然后把我每次交给 AI 的话拆开。只要能说清你为什么把这个按钮留在这里，你就已经在做设计了。","如果只给你们十分钟，最先确认什么？","有人说配色，我会再问一句，如果地点写错了，今晚大家会去哪儿？先把事实和任务定下来。","刚才屏幕说成功了，谁能证明领到了票？"],["我在纸上写“还剩一张”。两个人都看到了这句话，两个手机都可以把按钮改成绿色。要是他们同时点，谁拿到最后一张？这就需要有一个大家都认可的地方来核对和扣减。服务器上的程序负责判定，数据库可以在一次受保护的写入中记录结果。","刷新以后还在，就证明它进了学校名单吗？","也可能只记在这台手机里。得看权威服务返回的记录，不能拿按钮颜色当凭据。","我们先把浏览器拿到的几个文件认清。"],["把网页想成一张节目单。HTML 里的 h1 告诉浏览器“这是主标题”，button 说明这个东西可以操作。CSS 能让标题从 28 像素变成 64 像素。JS 在你按下按钮时执行一段动作。现在把它们装回同一个 HTML，也能工作。这三个词说的是分工，文件数量可以变。","标题的字错了和标题太小，是同一个问题吗？","在今天的项目里，字错了优先看 index.html，太小看 style.css。若是点击后才出现的字，去 app.js 找生成它的地方。","网页里还会引用别的文件，搬家时最容易漏的是图片。"],["看文件树，缩进一层表示进了一个文件夹。我们站在 index.html 旁边，先进入 assets，再找 night.png。把整包复制到优盘后，它们之间的位置没变，这就是相对路径好用的原因。","同学只拿走入口文件，能看到这张图吗？","本例不能。若插画直接嵌在 HTML 里，比如这份课件，才可以仅带一个文件。","那么怎样从 AI 那里一次拿对交付物？"],["先报一下手上工具的能力。有的只会回文字，有的能交附件，有的能读本地项目。只会回文字也能做网页，要求把所有内容放在一个文件里。若收到一个有很多文件的压缩包，先解压，不要在压缩软件里只打开一项。看到 localhost 时记住，这个地址通常指当前设备。","电脑上的 localhost 发到班群能用吗？","每个人点开都在找自己的机器。要给别人看，需要部署到他们能访问的地址。","项目做大了，换一个 AI 怎么让它快速接手？"],["文件名末尾的 md 表示 Markdown，一种能用普通文字写标题和列表的格式。README 说明怎么运行，AGENTS 写这个项目的长期约定。技能文件记录一套可重复的工作方法。具体助手是否自动读取，要看它的支持情况。","每次我都要说“不许引入外部字体”，放哪儿？","这个项目长期有效就写进 AGENTS.md。换成普通对话工具，就把这一段随需求发过去。","接下来把编辑器关上，想想点链接的人。"],["同一个音乐节，买票前、领票后和演员进场用的首页可能完全不同。UI 是用户能看到、能操作的界面。UX 是他带着目标使用时的完整体验。按钮画得很漂亮，老观众却要重新走一遍报名，界面好看也会让人着急。","领过票的人最想找什么？","可能是票码，也可能是入口路线。先问一个真的要去的人，别根据设计者自己的习惯猜。","怎么快速发现我们的第一屏有没有传达对内容？"],["第一屏的边界取决于设备和浏览器。同学用的矮屏手机，可能连海报下面那行日期都看不到。先请大家当路人，五秒以后我关掉画面。请复述你确定看到的东西，记不住也算一个有价值的结果。","只记得有家唱片店，说明什么？","插画很成功，活动信息却可能不够突出。我们可以先试着放大活动名，再找一位没看过的人测。","下一步，我会去哪找能解决这个问题的参考？"],["拿到活动需求，我先开 Lapa Ninja 的 Event 分类。挑两张，先别截图，把网页缩小，看哪里是大标题，哪里开始讲票价。再去 Siteinspire 看网格怎么对齐。要研究点击后如何出现票，我才会打开动效作品或流程库。每次收藏写一句准备借什么，不写就不收藏。","有人只想解决“点完以后不知道成没成功”，该看哪一站？","先看 Mobbin 里完整操作前后的界面，再看 Awwwards 的运动方式。只找一张漂亮首页，很难知道下一步。","一起把一个真实活动站缩成适合校园的一页。"],["你们可以点存档看这个案例。它有好几个活动区域，观众可能先找日程再决定去听谁。我们只有一个时间、一个地点、一个动作。如果还把日程、票档、订阅并排摆上去，反而要求新生多做三次判断。看这两幅草图，一幅负责吸引，一幅负责查信息。","两张图都喜欢，怎么避免拼贴感？","先统一标题、正文和按钮用的字，再选一个主色。两张图只各贡献一条关系。","怎样把这个判断说成 AI 能照做的话？"],["把参考图发过去之前，我会在旁边写三行。保留左文右图和明暗对比。替换品牌、文案和画面。舍弃背景上滚动的小字。若模型能看图，先让它复述这三条，确认读对了再动手。若只能处理文字，就直接给规则和你自己的内容。","AI 能从一张静态截图猜出滚动效果吗？","可能猜得到一种，但没有证据。补一段自己有权使用的录屏，或者写清触发动作、初态和终态。","下面把全班的选择拼成一条可用的指令。"],["请左边同学选对象，中间同学选画面，右边同学选反馈方式。我们只动一个选项，盯住右边哪一部分跟着变。再把指令打开看，你能在文字里找到刚才那次变化吗？我写指令时先填使用场景和事实，再写布局、状态、交付文件和我准备用来验收的动作。","假如 AI 做完了，怎样证明这条指令够具体？","把它交给另一个没听过这节课的人，他能按原话逐条检查标题、按钮、反馈和打开方式。检查不了的地方还得补。","现在故意把这些要求拿掉，看看结果。"],["“高级”可以指字体克制，也可以指霓虹和粒子。我让 AI 自己猜，它很可能先送我一句宏大的口号。我们这一轮只把对象和动作补进去，下一轮补活动资料，最后才要它按风格落地。比较时要保留上一版，方便知道是哪一句产生了影响。","如果它多编了一个赞助商，怎么回？","列出页面里所有具体事实，逐条标注来自哪份资料，没有来源的删除或标待确认。","已经有第一版，先看最值得改的地方。"],["Hero 通常指首页开头的主视觉区域。CTA 就是希望访客采取的行动，比如预约。它可以是链接或按钮。跳去另一页常用链接，在当前页面执行动作常用按钮。把六个动作都涂成同一种亮色，访客还要从头读到尾才知道点哪一个。","“了解更多”和“免费预约”哪个更好？","看点完会发生什么。只打开详情时写“查看演出详情”。进入预约流程时写“免费预约”。","把文字定下来，接着控制目光顺序。"],["设计师说的字阶，是几个固定大小之间的关系。先只用三档，最大给活动名，中间给时间，最小给补充说明。留白也分两种，时间地点是同组，靠近一点。按钮开始新动作，隔开一点。把眼睛眯起来，你仍然应该能找到最重要的那一块。","把标题一直放大，会一直更醒目吗？","会挤出多余的行，甚至把按钮推走。先锁住其他条件，只拉字号，再拉间距，找出变坏的位置。","如果字号已经合适，还有什么能让后排看不清？"],["白底上接近白色的灰字很轻，大家却读不清。对比度是两种颜色相对亮度的比值。相同颜色是 1 比 1，纯黑对白是 21 比 1。WCAG 是网页无障碍指南，AA 是其中一个符合级别。这里只用普通正文的门槛做练习。","变成绿色就能证明整个网站无障碍吗？","这里只测一对颜色。还要看键盘、焦点和状态提示。失败时最好同时写出原因，避免只靠红绿区分。","再把同一套颜色搬到窄屏上。"],["px 是网页布局里的像素单位，和设备面板上的物理点不一定一一对应。断点是布局改排法的位置。手机里常见两种选择，图在上面建立气氛，或把按钮放到图之前方便操作。我们得用真实高度验证到底哪种更合适。","为什么测 619 和 620 这两个很近的宽度？","一个刚好进入窄版，一个仍然在宽版。最容易漏掉的是两套规则交接的那一刻。","布局能变，按钮出现的过程也能设计。"],["毫秒是千分之一秒。先把时长拉到一秒，眼睛就能看出“匀速”和“减速”有什么不同。减速时前半段走得多，最后轻轻停下来。把它缩到两百多毫秒，再看这个动作有没有帮助你理解票已出现。","同学说这个动画有点晕，直接砍掉会丢信息吗？","如果只靠飞进来表达成功，就会。把“预约成功”写清楚，减少动效时依旧看得懂。","有一种动效比入场更重要，就是等待反馈。"],["模拟第一次请求，按下之后按钮变成正在预约。如果这时没反应，有人会再点三次。这里我们先锁住按钮，让用户知道系统在处理。网络明确断开时再恢复按钮，告诉对方没发出去。真正的在线服务还得防重复写入。","所有网络错误都可以放心再点一次吗？","不一定。超时可能只是回复没到，服务端已处理。先查预约记录再决定是否重试。","这类容易忘掉的检查，可以交给助手反复做。"],["同一个助手今天查校园音乐节，明天查社团招新。如果每次都担心忘掉手机、焦点和失败反馈，可以把这套步骤保存起来。Skill 是给支持它的助手读的工作说明，有时还带例子和脚本。普通聊天框也能借用里面的步骤。","调用技能就一定有浏览器吗？","技能告诉助手怎样做事，环境还得提供能用的工具和权限。","那我到哪里找比较多人用、又适合网页设计的技能？"],["这四个项目我会按输出区分。想看到两种有差异的视觉方案，先试 frontend-design。想把字阶和色板固定下来，查 UI UX Pro Max。写完页面，让 Vercel 的规则审查界面代码。需要真的打开网页按按钮，再考虑浏览器工具。四项不必一起装。","安装榜的第一名就一定最适合我们吗？","安装次数只能说明有多少使用痕迹。同一个任务，比较它交出的截图、改动范围和能否复现。名字相同还要核对作者。","我们来拆开一次安装，看看这行英文实际选了什么。"],["npx 是运行软件包命令的工具。skills add 表示添加技能，后面那对斜杠分开的名字是发布者和仓库。--skill 指具体哪一个，-a codex 指给哪个助手用。安装第三方代码前先看项目说明和相关脚本。今天不需要在教室里执行。","列表里没出现名字，怎么办？","确认打开的是解压后的项目根目录，文件夹里包含 SKILL.md 和它引用的资料。重开会话再看技能列表。仍不支持就把流程贴给助手。","接着看我们自己写的中文技能。"],["开头这段叫元数据。name 让助手知道它叫什么，description 帮它判断什么时候值得用。下面的文字要能操作，比如“把按钮换成十三个字，在 320 像素宽度确认末尾是否能看到”。最后约定结果格式，免得拿到一句笼统的“看起来不错”。","怎么测试一个自己写的 Skill？","准备一条应该触发的请求、一条不相干的请求，再给它一个你已经知道答案的故障。看它选对没有、查到没有。","现在把它用在一个已知有问题的页面。"],["请读这两句报告。第一句“移动端体验不好”，第二句“320 宽时最后两个字看不见，390 宽时完整”。假设你只剩五分钟，第二句能带你直接复现。再往前一步，找到是谁让它只能显示一行。","报告写了很精确的数字，就一定测过吗？","请它交出操作记录、测量方法或者截图，自己再做一遍。课件中展示的这份报告是示例。","我们自己动手验证一下。"],["截屏时保留一点周围环境，最好标清宽度。告诉 AI 先把按钮换成长文案，再复现，然后只放开换行和高度限制。假如它为了塞下文字，把所有字都缩成十二像素，虽然不截断了，问题真的修好吗？","修长文案还要再看短文案吗？","要。顺便检查按钮是不是歪了、点击区域是否还够用。这种确认原来好的功能没有被改坏的动作叫回归测试。","接下来让同学换一种方式验收。"],["Tab 会把焦点移到下一个可操作元素。焦点框告诉你按下回车将触发哪个对象。如果按钮只有鼠标悬停才出现，键盘用户就可能找不到。检查时我会把鼠标完全拿开，连第一次操作也用键盘。","图片没加载，网页还能完成任务吗？","如果活动时间写死在海报里，图没了就丢了。关键信息要用真正的文字再表达。","现在用这个办法操作完整网页。"],["右边运行的是导出项目里的那段逻辑。看它等待时能不能重复点，失败以后按钮有没有恢复。所谓原型，就是让大家以较低成本先体验一条流程，找出问题后再决定哪些功能值得真的去接后端。","这份网页能直接替学校收报名吗？","不能。缺少真实服务和持久记录。它现在能交付的是页面与操作流程。","如果这页在别人电脑上出错，我们怎样求助？"],["先分故障发生在哪一步。图片位置是空的，先看网络请求。点了没变化，先看脚本异常。自己能打开而别人进不去，先查链接和访问范围。每次只追第一条相关线索，后面的错误可能只是连带结果。","报错截图要带什么？","操作前提、操作动作、实际结果和一条完整报错。先移除个人资料和凭据。","最后让一个没有登录的人试开链接。"],["这张课件就遇到过“发布成功，但同学要登录”的问题。GitHub 负责存版本，Netlify 负责把文件放到可访问的站点。发布成功只说明有了一个版本。分享时要复制正式地址，确认访客范围，再用无痕窗口验证。","手动上传的网站，改了 GitHub 会自动更新吗？","手动上传通常要重新发布。只有设置了相应的自动构建部署流程，才会跟着指定分支更新。","现在把音乐节换成另一件真实的小事。"],["今天你们要招的是来摆摊的人，别做成给逛摊同学看的购书页。一个人负责说需求，一个人负责挑毛病。前一分钟定对象和行动，中间两分钟写指令或画草图。没有电脑的同学就用纸画。第四分钟交换，最后一分钟只改一处。","如果对方完全不说话，怎么测试？","把纸或屏幕递过去，只说“你想周六来摆摊，请开始”。观察他先点哪里，停顿在哪句话，不要给他指路。","时间到，请把第一次被误解的地方留下来。"],["我想听到的是“我以为这里可以去买书，所以没点”，而不是一句“还行”。把这句话写在修改前的截图旁边。再把“立即参加”换成“免费预约摊位”，去问另一个没听过你解释的人。","四项都打勾就满分了吗？","这四项是今天的最低验收条件。把同学原话和你实际改掉的东西放在一起，更能说明你学会了什么。","最后把今天做过的事装进一个可以带走的文件夹。"],["回去以后挑一件你真的要办的事情。找两张参考，分别写下要借的一条规则。把用户、场景、动作和事实发给 AI。拿到页面后给别人试，再把遇到的一个卡点改掉。把这两张截图并排放在一起，就是一次有依据的设计迭代。","今晚只记一句话，记哪一句？","我希望谁打开这页，他下一步要做什么，我怎样知道他做到了？","先导出练习包，再留时间给同学提问。"]];
+function notesFile(){return slides.map((s,i)=>{let [a,q,b,c]=talk[i];return ['## '+timestamp(i)+' '+s.title,s.say,a,'现场操作　'+s.how,'问同学　'+q,'可以接着说　'+b,'收束　'+s.point,'过渡　'+c].join('\n\n')}).join('\n\n')}
+const spans=slides.map((s,i)=>slides.slice(0,i).reduce((a,b)=>a+b.time,0)),assignments=[0,2,2,3,7,4,6,8,9,10,5,16,5,5,14,14,14,15,16,2,17,18,19,20,5,14,7,12,3,11,15,16];
+const codeList=[['index.html',htmlFile],['style.css',cssFile],['app.js',jsFile],['AGENTS.md',projectRules],['SKILL.md',skillText],['灵感站与技能',talkExtras()],['术语表',glossary.map(a=>a.join('\n')).join('\n\n')]];
+function note(i){let s=slides[i],[a,q,b,c]=talk[i];return '<p>'+s.say+'</p><p>'+a+'</p><p><b class="sun">现场操作　</b>'+s.how+'</p><p><b class="accent">问同学　</b>'+q+'</p><p><b class="sun">接着讲　</b>'+b+'</p><p>'+s.point+'</p><p class="accent">'+c+'</p>'}
 function timestamp(i){return '第 '+pad(i+1)+' 页　/　'+spans[i]+'–'+(spans[i]+slides[i].time)+' 分钟　/　本页 '+slides[i].time+' 分钟'}
 function updateSpeaker(){
  if(!speaker||speaker.closed)return;let i=atPage;const main=speaker.document.querySelector('main');
@@ -1233,40 +1442,40 @@ function updateSpeaker(){
 function present(){
  if(!speaker||speaker.closed){
  speaker=window.open('','echoAiLecturer','width=865,height=810');if(!speaker){toast('新窗口未能打开，按 N 查看同屏讲稿');return}
- speaker.document.write('<!doctype html><meta charset="utf-8"><title>像素夜校 · 讲稿</title><style>body{margin:0;background:#15142e;color:#fff3ce;padding:28px 38px;font:22px/1.58 "Microsoft YaHei",sans-serif}h1{font-size:33px;margin:12px 0}p{margin:16px 0}.sun{color:#ffbd6d}.accent{color:#75f8d9}button{background:#353452;color:inherit;border:none;font:inherit;padding:7px 15px;margin:22px 8px 0 0;cursor:pointer}</style><main></main><button>← 上一页</button><button>D 操作</button><button>下一页 →</button>');
+ speaker.document.write('<!doctype html><meta charset="utf-8"><title>像素夜校 · 讲稿</title><style>body{margin:0;background:#15142e;color:#fff3ce;padding:16px 30px 86px;font:19px/1.5 "Microsoft YaHei",sans-serif}h1{font-size:28px;margin:8px 0}p{margin:10px 0}.sun{color:#ffbd6d}.accent{color:#75f8d9}button{background:#353452;color:inherit;border:none;font:inherit;padding:7px 15px;margin:22px 8px 0 0;cursor:pointer}</style><main></main><nav style="position:fixed;bottom:0;left:0;width:100%;text-align:center;background:#15142e;padding-bottom:10px"><button>← 上一页</button><button>D 操作</button><button>下一页 →</button></nav>');
  speaker.document.close();speaker.document.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>key(['arrowleft','d','arrowright'][i]));speaker.onkeydown=e=>{if(['ArrowLeft','ArrowRight','PageUp','PageDown','d','D',' '].includes(e.key)){e.preventDefault();key(e.key.toLowerCase())}}
  }updateSpeaker();speaker.focus()
 }
 function hide(){dialog.hidden=true;dialog.dataset.type='';overlay.innerHTML='';$('#base').inert=!lab;$('#three').inert=lab}
 function popup(title,html,type){
- dialog.dataset.type=type;dialog.hidden=false;$('#base').inert=true;$('#three').inert=true;
+ $('#msg').hidden=true;dialog.dataset.type=type;dialog.hidden=false;$('#base').inert=true;$('#three').inert=true;
  overlay.innerHTML='<div class="bar"><h2>'+title+'</h2><button id="xclose" aria-label="关闭">×</button></div>'+html;overlay.scrollTop=0;$('#xclose').onclick=hide;$('#xclose').focus({preventScroll:true})
 }
 function routes(){
  popup('不用手写代码，怎样开始？','<div class="mainrow" style="align-items:start;margin-top:32px"><div><h3 class="sun">只有聊天框</h3><p>① 复制“生成第一版”指令，再加上只交付单个 HTML 的要求。</p><p>② 下载它给出的 index.html。如果只返回代码，用纯文本编辑器保存为 UTF-8 的 index.html，去掉代码围栏。</p><p>③ 双击打开，截下问题，连同完整文件一起发回去。</p>'+usePrompt(7,'复制单文件指令')+'</div><div><h3 class="accent">有编程助手</h3><p>① 下载练习包并完整解压，打开 echo 文件夹，先让助手读项目。</p><p>② 让它复述入口和文件分工，再要求只改一处，汇报改动文件。</p><p>③ 打开 index.html 复测，确认可用再保存一次版本。</p>'+usePrompt(8,'复制项目指令')+'</div></div>','routes')
 }
 function resource(tab=0,n=0){
- popup('资料包　/　'+['AI 指令','项目源码','开源资源'][tab],'<div class="row" style="margin:21px 0">'+['AI 指令','项目源码','开源资源'].map((s,j)=>'<button data-tab="'+j+'" class="chip '+(j===tab?'on':'')+'">'+s+'</button>').join('')+'<button class="action" id="zip">导出练习 ZIP　↓</button></div><div id="res"></div>','c');
+ popup('资料包　/　'+['AI 指令','项目源码','网站与文档'][tab],'<div class="row" style="margin:21px 0">'+['AI 指令','项目源码','网站与文档'].map((s,j)=>'<button data-tab="'+j+'" class="chip '+(j===tab?'on':'')+'">'+s+'</button>').join('')+'<button class="action" id="zip">导出练习 ZIP　↓</button></div><div id="res"></div>','c');
  $('#zip').onclick=exportKit;let r=$('#res');
- if(tab===2){r.innerHTML='<p>所有课堂示例均可离线使用。以下原始资料需要联网查看。</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:16px 30px">'+links.map(([s,u])=>'<a target="_blank" rel="noopener noreferrer" style="font-size:22px;border-bottom:1px solid #706e96;padding-bottom:5px" href="'+u+'">'+s+' ↗</a>').join('')+'</div>';return}
+ if(tab===2){r.innerHTML='<p>所有课堂示例均可离线使用。以下原始资料需要联网查看。</p><div class="refGrid" style="display:grid;grid-template-columns:1fr 1fr;gap:16px 30px">'+links.map(([s,u])=>'<a target="_blank" rel="noopener noreferrer" style="font-size:22px;border-bottom:1px solid #706e96;padding-bottom:5px" href="'+u+'">'+s+' ↗</a>').join('')+'</div>';return}
  const items=tab===1?codeList:prompts;
  r.innerHTML='<div style="display:grid;grid-template-columns:312px 1fr;gap:25px;"><div class="file">'+items.map(([s],i)=>'<button class="'+(i===n?'on':'')+'" style="font-size:21px;min-height:50px;padding:10px 5px" data-item="'+i+'">'+pad(i+1)+'　'+s+'</button>').join('')+'</div><div><pre tabindex="0" style="margin-top:0">'+esc(items[n][1])+'</pre>'+btn('复制内容','copyText','alt')+'</div></div>';$('#copyText').onclick=()=>copy(items[n][1]);all('[data-item]').forEach(b=>b.onclick=()=>resource(tab,+b.dataset.item))
 }
 function pop(k){
  if(!dialog.hidden&&dialog.dataset.type===k)return hide();
- if(k==='n'){popup(slides[atPage].title,'<p class="accent">'+timestamp(atPage)+'</p>'+note(atPage)+'<div class="bar"><span class="small dim">下一页　'+(slides[atPage+1]?.title||'课程结束')+'</span><button class="alt" data-k="p">P　独立讲稿窗口</button></div>',k)}
- if(k==='o')popup('课程目录　/　60 分钟','<div class="menu">'+slides.map((s,i)=>'<button data-go="'+i+'" class="'+(i===atPage?'on':'')+'"><span>'+pad(i+1)+'</span>'+s.title+'</button>').join('')+'</div>',k);
- if(k==='c')resource(0,atPage===3?1:atPage===4?2:atPage===17?3:atPage===18?4:atPage===19?5:atPage===21?6:0);
- if(k==='h')popup('讲台快捷键','<p>← → 或翻页笔　上一页 / 下一页　　　空格　下一页　　　F　全屏</p><p>D　演示当前步骤　　　R　重置当前页　　　O　目录</p><p>N　同屏讲稿　　　P　独立讲稿窗口　　　C　指令、源码和练习包</p><p>E　三维实验或返回　　　Esc　关闭面板或退出实验　　　B　重播开场</p><p>L　调整动效并重置本页　　　Home / End　首页 / 末页</p><p class="sun">双屏教学时，按 P 把讲稿窗口拖到讲者屏幕。先点击课件，再按 F。</p><p>所有生成结果均为预制案例，网页操作在本机运行。当前'+(lite?'使用轻量模式。':'使用完整动效。')+'</p>',k)
+ if(k==='n'){popup(slides[atPage].title,'<p class="accent">'+timestamp(atPage)+'</p>'+note(atPage)+'<div class="bar"><span class="small dim">下一页　'+(slides[atPage+1]?.title||'课程结束')+'</span><button class="alt" id="allnotes">下载全套讲稿</button><button class="alt" data-k="p">P　独立讲稿窗口</button></div>',k)}
+ if(k==='n')$('#allnotes').onclick=()=>save('像素夜校-逐页讲稿.md',notesFile());if(k==='o')popup('课程目录　/　60 分钟','<div class="menu">'+slides.map((s,i)=>'<button data-go="'+i+'" class="'+(i===atPage?'on':'')+'"><span>'+pad(i+1)+'</span>'+s.title+'</button>').join('')+'</div>',k);
+ if(k==='c')resource(0,({3:1,4:2,17:3,18:4,19:5,21:6,25:7,28:1,30:4})[order[atPage]]||0);if(k==='g')popup('随堂词典　/　常见术语','<div class="lex">'+glossary.map(([a,b])=>'<div><b>'+a+'</b>'+b+'</div>').join('')+'</div>',k);
+ if(k==='h')popup('讲台快捷键','<p>← → 或翻页笔　上一页 / 下一页　　　空格　下一页　　　F　全屏</p><p>D　演示当前步骤　　　R　重置当前页　　　O　目录　　　G　词典</p><p>N　同屏讲稿　　　P　独立讲稿窗口　　　C　指令、源码和练习包</p><p>E　三维实验或返回　　　Esc　关闭面板或退出实验　　　B　重播开场</p><p>L　调整动效并重置本页　　　Home / End　首页 / 末页</p><p class="sun">双屏教学时，按 P 把讲稿窗口拖到讲者屏幕。先点击课件，再按 F。</p><p>所有生成结果均为预制案例，网页操作在本机运行。当前'+(lite?'使用轻量模式。':'使用完整动效。')+'</p>',k)
 }
-let artFrame;function skyStart(){cancelAnimationFrame(artFrame);artFrame=requestAnimationFrame(night)}
+let artFrame;function skyStart(){cancelAnimationFrame(artFrame);anim.clearRect(0,0,480,270);artFrame=requestAnimationFrame(night)}
 function go(n){
  if(n<0||n>=slides.length)return;stopSound();clearInterval(timer);clearTimeout(opening);intro.hidden=true;lab=true;$('#three').hidden=true;atPage=n;hide();$('#msg').hidden=true;
- let s=slides[n];document.activeElement?.blur();page.className='';page.innerHTML='';stage.className=(n===0||n===23?'land ':'')+(lite?'lite':'');
- $('#chapter').textContent='/　'+(n===0?'开场':n<5?'需求与指令':n<10?'网页设计':n<13?'项目文件':n<17?'开源与 Skill':n<21?'修改与交付':'课堂实践');
+ let s=slides[n];document.activeElement?.blur();page.className='';page.innerHTML='';stage.className=(n===0||n===slides.length-1?'land ':'')+(lite?'lite':'');
+ $('#chapter').textContent='/　'+sections[s.unit];stage.style.setProperty('--glow',['#70f5de','#ffca74','#a7baff','#88efcc','#ff997e','#ffe088'][s.unit]);stage.style.setProperty('--hue',[0,-28,24,50,-18,12][s.unit]+'deg');
  $('#counter').textContent=pad(n+1)+' / '+slides.length;$('#prev').disabled=!n;$('#next').disabled=n===slides.length-1;$('#do').innerHTML='<kbd>D</kbd>'+s.action;
  $('#dots').innerHTML=slides.map((v,i)=>'<button data-go="'+i+'" class="'+(i===n?'now':i<n?'done':'')+'" aria-label="'+v.title+'" title="'+v.title+'"></button>').join('');
- doIt=null;s.build();void page.offsetWidth;page.className='in';skyStart();updateSpeaker()
+ doIt=null;s.build();all('#dots button').forEach((b,i)=>{if(i&&slides[i-1].unit!==slides[i].unit)b.classList.add('newUnit')});void page.offsetWidth;page.className='in';skyStart();updateSpeaker()
 }
 function replay(){
  go(0);intro.hidden=false;$('#base').inert=true;opening=setTimeout(reveal,lite?850:1730)
@@ -1281,7 +1490,7 @@ function mode(v){lab=v;$('#three').hidden=v;$('#base').inert=!v;$('#three').iner
 function stopTour(){}
 const extras=[0,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20];
 $('#other3').onclick=()=>{popup('选择一个三维实验','<div class="menu">'+extras.map((x,i)=>'<button data-extra="'+x+'"><span>'+pad(i+1)+'</span>'+lessons[x][0].replaceAll('<br>','')+'</button>').join('')+'</div>','more');all('[data-extra]').forEach(b=>b.onclick=()=>open3(+b.dataset.extra))};
-function open3(number=assignments[atPage]){
+function open3(number=assignments[order[atPage]]){
  hide();stopSound();idx=number;try{if(!film)film=startWorld();if(!film){toast('这台设备没有可用的 WebGL，课堂实验仍能使用');return}
  mode(false);let a=lessons[idx];caption.innerHTML='<h1>'+a[0]+'</h1><p>'+a[1]+'</p><div id="live3"></div>';$('#gesture').textContent=a[3];film.load(idx,idx)
  }catch(e){mode(true);toast('三维场景不可用，已保留课堂实验')}}
@@ -1289,12 +1498,12 @@ function key(k){
  if(k==='f'){try{(document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()).catch(()=>toast('请按 F11 切换浏览器全屏'))}catch{toast('请按 F11 进入浏览器全屏')}return}
  if(!intro.hidden){reveal();if([' ','arrowright','pagedown','enter'].includes(k))return}
  if(k==='escape'){if(!dialog.hidden)hide();else if(!lab)mode(true);document.activeElement?.blur();return}
- if(k==='p'){hide();present();return}if(['n','c','o','h'].includes(k))return pop(k);
+ if(k==='p'){hide();present();return}if(['n','c','o','h','g'].includes(k))return pop(k);
  if(k==='b')return replay();if(k==='l'){lite=!lite;go(atPage);toast(lite?'轻量模式已开启':'已恢复动效');return}
  if(k==='home'||k==='end')return go(k==='home'?0:slides.length-1);
  if(k==='e'){hide();if(lab)open3();else mode(true);return}
  if(k==='r')return lab?go(atPage):open3(idx);
- if(k==='d'){hide();return lab?doIt?.():film?.change()}
+ if(k==='d'){hide();if(lab)pulse(1090,756,6);return lab?doIt?.():film?.change()}
  let n=['arrowleft','pageup','arrowup'].includes(k)?-1:['arrowright','pagedown','arrowdown',' '].includes(k)?1:0;
  if(n&&atPage+n>=0&&atPage+n<slides.length){let notes=dialog.dataset.type==='n';go(atPage+n);if(notes)pop('n')}
 }
@@ -1302,7 +1511,7 @@ function keys(e){
  if(e.ctrlKey||e.altKey||e.metaKey)return;let k=e.key.toLowerCase();if(k==='process'&&e.code.startsWith('Key'))k=e.code.slice(3).toLowerCase();
  if(e.target.matches('input[type=range]')&&/^(arrow|home|end)/.test(k))return;
  if(k===' '&&e.target.matches('button:focus-visible')&&dialog.hidden)return;
- if(!['arrowleft','arrowright','arrowup','arrowdown','pageup','pagedown',' ','home','end','escape','d','f','p','n','o','c','r','l','h','b','e'].includes(k))return;
+ if(!['arrowleft','arrowright','arrowup','arrowdown','pageup','pagedown',' ','home','end','escape','d','f','p','n','o','c','r','l','h','b','e','g'].includes(k))return;
  e.preventDefault();if(!e.repeat)key(k)
 }
 intro.onclick=reveal;document.addEventListener('keydown',keys);document.addEventListener('click',e=>{
@@ -1363,7 +1572,7 @@ const lessons=[
  ['听得见吗？','让听众决定何时播放。','试听 / 暂停','120 BPM　离线合成'],
  ['读懂一个按钮','从看得见的文字，找到控制它的代码。','加一层代码','HTML / CSS / JavaScript'],
  ['让 AI 改对','告诉它怎样复现错误，以及什么必须保留。','复现 / 修复','看长文案能否完整显示'],
- ['换个条件，<br>还能预约吗？','关掉图片，换成键盘，试试最窄的屏幕。','切换条件','回到课堂第 19 页，可用 Tab 实测'],
+ ['换个条件，<br>还能预约吗？','关掉图片，换成键盘，试试最窄的屏幕。','切换条件','回到课堂第 26 页，可用 Tab 实测'],
  ['从首页到入场票','请一位同学来试。先别告诉他怎么用。','切换状态','按 D 分步查看出票过程'],
  ['五分钟，换你来','为旧书交换会画一张手机首页。<br>周六 14:00，图书馆前广场。<br>让新生免费预约一个摊位。','切换昼夜','拖动分界线，哪一边更容易预约？'],
  ['哪一边更好用？','哪边更容易找到活动信息和预约入口？','逐项互评','拖动分界线，比较信息层级'],
